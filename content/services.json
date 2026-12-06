@@ -1,0 +1,65 @@
+{
+  "nav": "Services",
+  "eyebrow": "Trailer repair",
+  "title": "Trailer services",
+  "intro": "We fix commercial trailers. Bring us brakes, axles, lights, decks and the jobs that need welding.",
+  "cards": [
+    {
+      "title": "Brakes & drums",
+      "summary": "Shoes, drums, slack adjusters, air lines. Most jobs out in [N] hours.",
+      "detail": "We check the foundation brakes and air system, then quote the work by axle.",
+      "image": ""
+    },
+    {
+      "title": "Axles & suspension",
+      "summary": "Bearings, seals, hangers, springs, air-ride. Alignment on site.",
+      "detail": "Bring the trailer in for bearing, seal, suspension or alignment work.",
+      "image": ""
+    },
+    {
+      "title": "Lights & wiring",
+      "summary": "Harnesses, LED conversions, ABS faults, seven-way plugs.",
+      "detail": "We trace faults in the harness, plugs and lighting before replacing parts.",
+      "image": ""
+    },
+    {
+      "title": "Decks & flooring",
+      "summary": "Hardwood, apitong, aluminium. Crossmember and rail repair.",
+      "detail": "We inspect the deck and supporting structure before quoting repair or replacement.",
+      "image": ""
+    },
+    {
+      "title": "Welding & fabrication",
+      "summary": "Frame cracks, rail splices, custom brackets, headboards.",
+      "detail": "Bring the trailer by so we can look at the damage and quote the work.",
+      "image": ""
+    },
+    {
+      "title": "Parts counter",
+      "summary": "Over the counter or shipped. Call with your VIN and we’ll pull it.",
+      "detail": "Call with your VIN or part number and we’ll check availability.",
+      "image": ""
+    }
+  ],
+  "processTitle": "How a job goes",
+  "steps": [
+    {
+      "title": "Bring it in",
+      "text": "Tell us what the trailer is doing."
+    },
+    {
+      "title": "Get a quote",
+      "text": "We quote before anything comes apart."
+    },
+    {
+      "title": "We do the work",
+      "text": "If something else turns up, we call before doing it."
+    },
+    {
+      "title": "Back on the road",
+      "text": "We go over what we fixed before you pull out."
+    }
+  ],
+  "partsTitle": "Need a part?",
+  "partsText": "Call the parts counter with your VIN or part number."
+}

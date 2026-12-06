@@ -1,0 +1,66 @@
+{
+  "title": "Trailer repair, parts & DOT inspections",
+  "description": "Trailer repair, parts and annual DOT inspections from Fast & Co. Trailer Services.",
+  "eyebrow": "Trailer repair · Parts · DOT inspection",
+  "heading": "Road-ready,\nand fast about it.",
+  "intro": "Fast & Co. repairs, inspects and outfits commercial trailers across [SERVICE AREA]. [N] bays, [N] techs, and a parts counter that opens at [TIME].",
+  "heroImage": "",
+  "heroLabel": "[HERO PHOTO]",
+  "heroCaption": "A trailer in the yard, overcast light.\nShoot wide, 3:2.",
+  "servicesEyebrow": "What we do",
+  "servicesHeading": "Brakes, bearings, lights, decks, axles.",
+  "stats": [
+    {
+      "value": "57",
+      "label": "Years in the yard"
+    },
+    {
+      "value": "[N]",
+      "label": "Service bays"
+    },
+    {
+      "value": "[N]",
+      "label": "Mile service radius"
+    },
+    {
+      "value": "[N]",
+      "label": "Hour DOT turnaround"
+    }
+  ],
+  "reviewsEyebrow": "What drivers say",
+  "reviewsTitle": "Fifty-seven years of repeat customers.",
+  "rating": "[4.8]",
+  "ratingCaption": "[N] reviews on Google",
+  "reviews": [
+    {
+      "text": "[REAL REVIEW, 25 WORDS OR FEWER — pick one about turnaround. A named job and a real timeframe beats any praise.]",
+      "name": "[NAME]",
+      "byline": "[COMPANY], [TOWN]"
+    },
+    {
+      "text": "[REAL REVIEW — pick one about the quote holding, or about being told what didn’t need fixing. This is the trust card.]",
+      "name": "[NAME]",
+      "byline": "Owner-operator, [TOWN]"
+    },
+    {
+      "text": "[REAL REVIEW — pick the longest-standing fleet customer. Years of the relationship carry more weight than adjectives.]",
+      "name": "[NAME]",
+      "byline": "Fleet manager, [COMPANY]"
+    }
+  ],
+  "dotEyebrow": "Annual DOT inspection",
+  "dotTitle": "In at eight, out before lunch.",
+  "dotIntro": "Full federal annual inspection on any trailer we can get on the pit: brakes, lights, tyres, coupling, frame, suspension. You leave with the sticker and a written list of anything we found but didn’t fix.",
+  "historyEyebrow": "Since 1969",
+  "historyTitle": "Four recessions and counting.",
+  "historyIntro": "[FOUNDER] opened the first bay in [CITY] in 1969 with [DETAIL]. The yard has moved once, the sign has been repainted twice, and the work has not changed: get the trailer right, get it back on the road.\n\nOur shortest-tenured tech has been here [N] years.",
+  "archiveImage": "",
+  "archiveLabel": "[ARCHIVE PHOTO]",
+  "archiveCaption": "The founder, the first yard, or the original sign. Black and white is fine.",
+  "areaEyebrow": "Service area",
+  "areaTitle": "Everything inside [N] miles of the yard.",
+  "mapImage": "",
+  "mapLabel": "[MAP]",
+  "mapCaption": "Yard pinned in orange, service radius drawn in green.",
+  "towns": "[TOWN] · [TOWN] · [TOWN] · [TOWN] · [TOWN] · [TOWN] · [TOWN] · [TOWN] · [TOWN] · [TOWN] · [TOWN] — and anywhere else you can get it to us."
+}

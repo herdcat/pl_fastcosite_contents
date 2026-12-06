@@ -1,0 +1,75 @@
+{
+  "nav": "DOT Inspections",
+  "eyebrow": "Annual DOT inspection",
+  "title": "DOT inspections for trailers",
+  "intro": "Bring your trailer in for its federal annual inspection. Call the shop for a slot.",
+  "price": "[YOUR PRICE]",
+  "priceLabel": "per trailer",
+  "slots": "[N] per day",
+  "slotsLabel": "walk-in slots",
+  "checksTitle": "What gets checked",
+  "checks": [
+    {
+      "title": "Brakes"
+    },
+    {
+      "title": "Lights & reflectors"
+    },
+    {
+      "title": "Tyres & wheels"
+    },
+    {
+      "title": "Coupling"
+    },
+    {
+      "title": "Frame"
+    },
+    {
+      "title": "Suspension"
+    },
+    {
+      "title": "Wheels & rims"
+    },
+    {
+      "title": "Rear impact guard"
+    }
+  ],
+  "stepsTitle": "On the day",
+  "steps": [
+    {
+      "title": "Check in",
+      "text": "Bring the trailer and its paperwork."
+    },
+    {
+      "title": "Pull into the bay",
+      "text": "Allow [N] minutes for the inspection."
+    },
+    {
+      "title": "Go over the findings",
+      "text": "We explain what passed and what needs work."
+    },
+    {
+      "title": "Get the paperwork",
+      "text": "Passing trailers leave with the inspection report and sticker."
+    }
+  ],
+  "faqTitle": "Questions about inspections",
+  "faqs": [
+    {
+      "title": "Do I need an appointment?",
+      "text": "Call the shop to check booking and walk-in availability."
+    },
+    {
+      "title": "What should I bring?",
+      "text": "Bring the trailer and its current paperwork."
+    },
+    {
+      "title": "Do you inspect power units?",
+      "text": "[CONFIRM POWER UNIT POLICY]"
+    },
+    {
+      "title": "What if it fails?",
+      "text": "[CONFIRM REPAIR AND REINSPECTION POLICY]"
+    }
+  ]
+}
