@@ -4,9 +4,9 @@
   "eyebrow": "Trailer repair · Parts · DOT inspection",
   "heading": "Road-ready,\nand fast about it.",
   "intro": "Fast & Co. repairs, inspects and outfits commercial trailers across [SERVICE AREA]. [N] bays, [N] techs, and a parts counter that opens at [TIME].",
-  "heroImage": "",
-  "heroLabel": "[HERO PHOTO]",
-  "heroCaption": "A trailer in the yard, overcast light.\nShoot wide, 3:2.",
+  "heroImage": "/media/dump-trailer.jpg",
+  "heroLabel": "Black tandem-axle dump trailer with its bed raised",
+  "heroCaption": "",
   "servicesEyebrow": "What we do",
   "servicesHeading": "Brakes, bearings, lights, decks, axles.",
   "stats": [
