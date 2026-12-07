@@ -70,6 +70,10 @@
     {
       "title": "What if it fails??",
       "text": "[CONFIRM REPAIR AND REINSPECTION POLICY]"
+    },
+    {
+      "title": "What is it works out?",
+      "text": "[TEXT]"
     }
   ]
 }
